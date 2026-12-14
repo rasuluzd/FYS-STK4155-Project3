@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "n": 500,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 100.7408926999924,
+      "validation": 0.7756,
+      "training": 0.99
+    },
+    {
+      "n": 500,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 79.70878800000355,
+      "validation": 0.7577,
+      "training": 0.978
+    },
+    {
+      "n": 500,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 92.62161860000924,
+      "validation": 0.766,
+      "training": 0.982
+    },
+    {
+      "n": 1000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 92.61900210000749,
+      "validation": 0.7976,
+      "training": 0.979
+    },
+    {
+      "n": 1000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 118.43655399999989,
+      "validation": 0.7979,
+      "training": 0.981
+    },
+    {
+      "n": 1000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 120.83083920000354,
+      "validation": 0.8011,
+      "training": 0.984
+    },
+    {
+      "n": 2000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 163.74101670000528,
+      "validation": 0.8306,
+      "training": 0.9855
+    },
+    {
+      "n": 2000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 133.90046209999127,
+      "validation": 0.8293,
+      "training": 0.98
+    },
+    {
+      "n": 2000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 152.14877280000655,
+      "validation": 0.8265,
+      "training": 0.9845
+    },
+    {
+      "n": 5000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 203.07541930000298,
+      "validation": 0.8557,
+      "training": 0.9822
+    },
+    {
+      "n": 5000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 241.43289409999852,
+      "validation": 0.851,
+      "training": 0.9816
+    },
+    {
+      "n": 5000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 321.4313981000014,
+      "validation": 0.859,
+      "training": 0.9878
+    },
+    {
+      "n": 10000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 329.94236659999297,
+      "validation": 0.8697,
+      "training": 0.9837
+    },
+    {
+      "n": 10000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 392.3605865999998,
+      "validation": 0.8717,
+      "training": 0.9846
+    },
+    {
+      "n": 10000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 303.67410689999815,
+      "validation": 0.8723,
+      "training": 0.9831
+    },
+    {
+      "n": 20000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 546.7750352000003,
+      "validation": 0.8814,
+      "training": 0.9806
+    },
+    {
+      "n": 20000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 749.194720799991,
+      "validation": 0.8845,
+      "training": 0.9844
+    },
+    {
+      "n": 20000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 609.7950755999918,
+      "validation": 0.8851,
+      "training": 0.9821
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1393.6033136999904,
+      "validation": 0.8995,
+      "training": 0.9823
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1498.48525350001,
+      "validation": 0.901,
+      "training": 0.9821
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1229.3225330999994,
+      "validation": 0.8985,
+      "training": 0.9708
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": true,
+      "seconds": 1705.8641623000149,
+      "validation": 0.9022,
+      "training": 0.9822
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": true,
+      "seconds": 1691.5927224000043,
+      "validation": 0.9022,
+      "training": 0.9834
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": true,
+      "seconds": 1477.7584250999935,
+      "validation": 0.8996,
+      "training": 0.9762
+    }
+  ]
+}

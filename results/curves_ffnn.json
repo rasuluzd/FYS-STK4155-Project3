@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "n": 500,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1036.7042231999949,
+      "validation": 0.7953,
+      "training": 1.0
+    },
+    {
+      "n": 500,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1076.1698711000063,
+      "validation": 0.7822,
+      "training": 1.0
+    },
+    {
+      "n": 500,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1083.2878825999942,
+      "validation": 0.7952,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1035.5448747000046,
+      "validation": 0.8181,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1045.2238871000009,
+      "validation": 0.818,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1059.8346632999892,
+      "validation": 0.8186,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1030.4631504999998,
+      "validation": 0.8371,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1058.6322319000028,
+      "validation": 0.8351,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1071.081884500003,
+      "validation": 0.8389,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1036.1319042999967,
+      "validation": 0.8613,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1087.3341258,
+      "validation": 0.8571,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1090.0266477999976,
+      "validation": 0.857,
+      "training": 1.0
+    },
+    {
+      "n": 10000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1055.4660969999968,
+      "validation": 0.8681,
+      "training": 0.9942
+    },
+    {
+      "n": 10000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1066.0346146999946,
+      "validation": 0.8734,
+      "training": 1.0
+    },
+    {
+      "n": 10000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1080.942148000002,
+      "validation": 0.8739,
+      "training": 1.0
+    },
+    {
+      "n": 20000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1044.7759922999976,
+      "validation": 0.8794,
+      "training": 0.9859
+    },
+    {
+      "n": 20000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1072.3655402000004,
+      "validation": 0.8798,
+      "training": 0.989
+    },
+    {
+      "n": 20000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1053.6696803000086,
+      "validation": 0.8782,
+      "training": 0.9899
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1048.4656185000058,
+      "validation": 0.893,
+      "training": 0.955
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1046.0910623999953,
+      "validation": 0.8955,
+      "training": 0.9565
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 622.113657000009,
+      "validation": 0.8904,
+      "training": 0.953
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": true,
+      "seconds": 615.8373730000021,
+      "validation": 0.8944,
+      "training": 0.9551
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": true,
+      "seconds": 617.0387642999995,
+      "validation": 0.8967,
+      "training": 0.9602
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": true,
+      "seconds": 609.1753592000023,
+      "validation": 0.8946,
+      "training": 0.9578
+    }
+  ]
+}

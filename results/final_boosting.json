@@ -1,0 +1,11 @@
+{
+  "hyperparameters": {
+    "learning_rate": 0.05,
+    "max_depth": 4
+  },
+  "seed": 2026,
+  "fit_seconds": 163.63911809999263,
+  "parameters": 150376,
+  "training_accuracy": 0.9819833333333333,
+  "test_accuracy": 0.8944
+}

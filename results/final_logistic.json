@@ -1,0 +1,12 @@
+{
+  "hyperparameters": {
+    "gamma": 0.003,
+    "lam": 0.0001,
+    "epochs": 18
+  },
+  "seed": 2026,
+  "fit_seconds": 3.2806694000028074,
+  "parameters": 7850,
+  "training_accuracy": 0.8620166666666667,
+  "test_accuracy": 0.8384
+}

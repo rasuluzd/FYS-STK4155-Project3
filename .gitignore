@@ -1,0 +1,24 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.aux
+*.log
+*.out
+*.blg
+*.bbl
+*Notes.bib
+results/log_*.txt
+Code/notebook_figures/
+
+# Not part of the hand-in: downloaded data, course material and working notes
+data/
+course_material/
+GUIDE.md
+overleaf.zip
+tmp/
+Project3-source.zip
+ReportExampleDanielBH.pdf
+Report-writing-comparison.pdf
+report/*.txt
+output/

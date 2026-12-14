@@ -1,0 +1,12 @@
+{
+  "hyperparameters": {
+    "dropout": 0.5,
+    "lr": 0.003,
+    "epochs": 19
+  },
+  "seed": 2026,
+  "fit_seconds": 136.80536979998578,
+  "parameters": 206922,
+  "training_accuracy": 0.9598666666666666,
+  "test_accuracy": 0.9233
+}

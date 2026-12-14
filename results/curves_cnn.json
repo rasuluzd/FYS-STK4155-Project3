@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "n": 500,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1077.7070453999913,
+      "validation": 0.8031,
+      "training": 1.0
+    },
+    {
+      "n": 500,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 938.1356365000247,
+      "validation": 0.7911,
+      "training": 1.0
+    },
+    {
+      "n": 500,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 990.6433590999804,
+      "validation": 0.818,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 976.9003484999994,
+      "validation": 0.8301,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1016.0291165999952,
+      "validation": 0.8375,
+      "training": 1.0
+    },
+    {
+      "n": 1000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1625.5941705000005,
+      "validation": 0.8329,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1604.97295570001,
+      "validation": 0.8557,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 1634.740638999996,
+      "validation": 0.8589,
+      "training": 1.0
+    },
+    {
+      "n": 2000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 1586.9302031999978,
+      "validation": 0.8541,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 1567.4327044000092,
+      "validation": 0.8805,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 406.48461239997414,
+      "validation": 0.8853,
+      "training": 1.0
+    },
+    {
+      "n": 5000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 409.29477920001955,
+      "validation": 0.8806,
+      "training": 0.9998
+    },
+    {
+      "n": 10000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 392.1948989999946,
+      "validation": 0.8955,
+      "training": 0.9994
+    },
+    {
+      "n": 10000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 390.3122602000076,
+      "validation": 0.8966,
+      "training": 0.9992
+    },
+    {
+      "n": 10000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 390.7357221999846,
+      "validation": 0.8999,
+      "training": 0.9996
+    },
+    {
+      "n": 20000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 391.9273748000269,
+      "validation": 0.9071,
+      "training": 0.9942
+    },
+    {
+      "n": 20000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 389.66098400001647,
+      "validation": 0.9092,
+      "training": 0.993
+    },
+    {
+      "n": 20000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 388.42099439998856,
+      "validation": 0.9096,
+      "training": 0.9892
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": false,
+      "seconds": 386.7159214000276,
+      "validation": 0.9188,
+      "training": 0.9608
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": false,
+      "seconds": 381.6024923000077,
+      "validation": 0.9199,
+      "training": 0.9601
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": false,
+      "seconds": 293.924220099987,
+      "validation": 0.9248,
+      "training": 0.9608
+    },
+    {
+      "n": 50000,
+      "repeat": 0,
+      "shuffled": true,
+      "seconds": 297.3517953999981,
+      "validation": 0.8856,
+      "training": 0.9342
+    },
+    {
+      "n": 50000,
+      "repeat": 1,
+      "shuffled": true,
+      "seconds": 298.9261850999901,
+      "validation": 0.8841,
+      "training": 0.931
+    },
+    {
+      "n": 50000,
+      "repeat": 2,
+      "shuffled": true,
+      "seconds": 285.7902703,
+      "validation": 0.8835,
+      "training": 0.9371
+    }
+  ]
+}

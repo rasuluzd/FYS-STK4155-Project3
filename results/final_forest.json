@@ -1,0 +1,11 @@
+{
+  "hyperparameters": {
+    "max_features": 28,
+    "min_samples_leaf": 1
+  },
+  "seed": 2026,
+  "fit_seconds": 29.189011999987997,
+  "parameters": 2980478,
+  "training_accuracy": 1.0,
+  "test_accuracy": 0.8798
+}
